@@ -1,0 +1,1241 @@
+ERROR - 2025-11-19 03:57:04 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 03:57:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234564]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 03:57:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:03\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:03\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 03:57:04 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:03\'
+WHERE `rentals`.`id` IN (\'1234564\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:03\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:03\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 03:57:07 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234563', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234563')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 03:57:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234563]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234563', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234563')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 03:57:07 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:07\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:07\'
+WHERE `rentals`.`id` IN (\'1234563\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:07\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:07\'
+WHERE `rentals`.`id` IN (\'1234563\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234563', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234563')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 03:57:07 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:07\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:07\'
+WHERE `rentals`.`id` IN (\'1234563\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:07\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:07\'
+WHERE `rentals`.`id` IN (\'1234563\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:07\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:07\'
+WHERE `rentals`.`id` IN (\'1234563\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234563', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234563')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 03:57:09 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234562', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234562')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 03:57:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234562]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234562', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234562')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 03:57:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:09\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:09\'
+WHERE `rentals`.`id` IN (\'1234562\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:09\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:09\'
+WHERE `rentals`.`id` IN (\'1234562\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234562', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234562')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 03:57:09 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:09\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:09\'
+WHERE `rentals`.`id` IN (\'1234562\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:09\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:09\'
+WHERE `rentals`.`id` IN (\'1234562\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 03:57:09\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 03:57:09\'
+WHERE `rentals`.`id` IN (\'1234562\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234562', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234562')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 04:06:44 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 04:06:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234564]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:06:44 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:06:44\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:06:44\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:06:44\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:06:44\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:06:44 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:06:44\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:06:44\'
+WHERE `rentals`.`id` IN (\'1234564\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:06:44\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:06:44\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:06:44\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:06:44\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 04:08:00 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 04:08:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234564]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:08:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:08:00\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:08:00\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:08:00\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:08:00\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:08:00 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:08:00\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:08:00\'
+WHERE `rentals`.`id` IN (\'1234564\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:08:00\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:08:00\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:08:00\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:08:00\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 04:11:59 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 04:11:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234564]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:11:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:11:59\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:11:59\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:11:59\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:11:59\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:11:59 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:11:59\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:11:59\'
+WHERE `rentals`.`id` IN (\'1234564\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:11:59\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:11:59\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:11:59\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:11:59\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 04:12:03 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 04:12:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234564]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:12:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:12:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:12:03\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:12:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:12:03\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:12:03 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:12:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:12:03\'
+WHERE `rentals`.`id` IN (\'1234564\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:12:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:12:03\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:12:03\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:12:03\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 04:13:12 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234562', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234562')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 04:13:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234562]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234562', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234562')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:13:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:13:12\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 04:13:12\'
+WHERE `rentals`.`id` IN (\'1234562\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:13:12\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 04:13:12\'
+WHERE `rentals`.`id` IN (\'1234562\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234562', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234562')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:13:12 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:13:12\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 04:13:12\'
+WHERE `rentals`.`id` IN (\'1234562\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:13:12\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 04:13:12\'
+WHERE `rentals`.`id` IN (\'1234562\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:13:12\', `days` = 1, `price_per_day` = 25, `total_price` = 25, `status` = \'completed\', `updated_at` = \'2025-11-19 04:13:12\'
+WHERE `rentals`.`id` IN (\'1234562\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234562', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234562')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:14:14 --> ParseError: syntax error, unexpected token "endif", expecting end of file
+[Method: GET, Route: admin/rentals]
+in APPPATH\Views\admin\rentals\index.php on line 105.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/rentals/index', [], true)
+ 3 APPPATH\Controllers\AdminController.php(272): view('admin/rentals/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->rentals()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:14:23 --> ParseError: syntax error, unexpected token "endif", expecting end of file
+[Method: GET, Route: admin/rentals]
+in APPPATH\Views\admin\rentals\index.php on line 105.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/rentals/index', [], true)
+ 3 APPPATH\Controllers\AdminController.php(272): view('admin/rentals/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->rentals()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 04:14:42 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 04:14:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+[Method: GET, Route: admin/rentals/return/1234564]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:14:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:14:42\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:14:42\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:14:42\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:14:42\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:14:42 --> [Caused by] mysqli_sql_exception: Unknown column 'days' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:14:42\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:14:42\'
+WHERE `rentals`.`id` IN (\'1234564\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:14:42\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:14:42\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals` SET `return_date` = \'2025-11-19 04:14:42\', `days` = 1, `price_per_day` = 54, `total_price` = 54, `status` = \'completed\', `updated_at` = \'2025-11-19 04:14:42\'
+WHERE `rentals`.`id` IN (\'1234564\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals` SET `return_date` = :return_date:, `days` = :days:, `price_per_day` = :price_per_day:, `total_price` = :total_price:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `rentals`.`id` IN :rentals.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\AdminController.php(591): CodeIgniter\Model->update('1234564', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->returnCar('1234564')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 04:27:22 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(688): CodeIgniter\Model->update('1234564', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->processReturn('1234564')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+ERROR - 2025-11-19 04:27:22 --> Process return error: Unknown column 'days' in 'field list'
+ERROR - 2025-11-19 04:27:33 --> mysqli_sql_exception: Unknown column 'days' in 'field list' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `rentals...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `rentals...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `rentals...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `rentals...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(688): CodeIgniter\Model->update('1234564', Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->processReturn('1234564')
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+ERROR - 2025-11-19 04:27:33 --> Process return error: Unknown column 'days' in 'field list'
+CRITICAL - 2025-11-19 04:32:09 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:33:30 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: GET, Route: admin/rentals/receipt/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:33:33 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: GET, Route: admin/rentals/receipt/1234562]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:35:07 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:35:11 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:36:53 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:36:57 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:37:00 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: GET, Route: admin/rentals/receipt/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:40:07 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:42:26 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:42:31 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:43:22 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: GET, Route: admin/rentals/receipt/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:43:26 --> ParseError: syntax error, unexpected token "extends", expecting identifier
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 8.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Models\\RentalModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\RentalModel')
+ 3 APPPATH\Controllers\AdminController.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\RentalModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AdminController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 04:48:32 --> ErrorException: Cannot use empty array elements in arrays
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 12.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-11-19 04:48:36 --> ErrorException: Cannot use empty array elements in arrays
+[Method: POST, Route: admin/rentals/process-return/1234564]
+in APPPATH\Models\RentalModel.php on line 12.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-11-19 05:03:58 --> mysqli_sql_exception: Duplicate entry 'AB 401' for key 'license_plate' in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ca...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ca...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ca...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ca...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(485): CodeIgniter\Model->insert(Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->storeCar()
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 05:03:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'AB 401' for key 'license_plate'
+[Method: POST, Route: admin/cars/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (:brand:, :model:, :license_plate:, :year:, :price_per_day:, :status:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\AdminController.php(485): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->storeCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 05:03:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'AB 401' for key 'license_plate'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'HONDA\', \'BEBAS\', \'AB 401\', \'2028\', \'67\', \'available\', \'2025-11-19 05:03:58\', \'2025-11-19 05:03:58\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'HONDA\', \'BEBAS\', \'AB 401\', \'2028\', \'67\', \'available\', \'2025-11-19 05:03:58\', \'2025-11-19 05:03:58\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (:brand:, :model:, :license_plate:, :year:, :price_per_day:, :status:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\AdminController.php(485): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->storeCar()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 05:03:58 --> [Caused by] mysqli_sql_exception: Duplicate entry 'AB 401' for key 'license_plate'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'HONDA\', \'BEBAS\', \'AB 401\', \'2028\', \'67\', \'available\', \'2025-11-19 05:03:58\', \'2025-11-19 05:03:58\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'HONDA\', \'BEBAS\', \'AB 401\', \'2028\', \'67\', \'available\', \'2025-11-19 05:03:58\', \'2025-11-19 05:03:58\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'HONDA\', \'BEBAS\', \'AB 401\', \'2028\', \'67\', \'available\', \'2025-11-19 05:03:58\', \'2025-11-19 05:03:58\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (:brand:, :model:, :license_plate:, :year:, :price_per_day:, :status:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\AdminController.php(485): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->storeCar()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 06:49:41 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: POST, Route: admin/rentals/create]
+in APPPATH\Controllers\AdminController.php on line 388.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Controllers\\AdminController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AdminController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AdminController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AdminController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+ERROR - 2025-11-19 07:10:24 --> mysqli_sql_exception: Column 'color' cannot be null in C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ca...', 0)
+#1 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ca...')
+#2 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ca...')
+#3 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ca...', Array, false)
+#4 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\app\Controllers\AdminController.php(102): CodeIgniter\Model->insert(Array)
+#8 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(933): App\Controllers\AdminController->storeCar()
+#9 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+#10 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\acer\Documents\asya\ngepress\codeigniter4-framework-68d1a58\system\rewrite.php(44): require_once('C:\\Users\\acer\\D...')
+#15 {main}
+CRITICAL - 2025-11-19 07:10:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'color' cannot be null
+[Method: POST, Route: admin/cars/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `color`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (:brand:, :model:, :license_plate:, :year:, :color:, :price_per_day:, :status:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\AdminController.php(102): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->storeCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 07:10:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'color' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `color`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'BMW\', \'1243\', \'35432\', \'2001\', NULL, \'10000\', \'available\', \'2025-11-19 07:10:24\', \'2025-11-19 07:10:24\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `color`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'BMW\', \'1243\', \'35432\', \'2001\', NULL, \'10000\', \'available\', \'2025-11-19 07:10:24\', \'2025-11-19 07:10:24\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `color`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (:brand:, :model:, :license_plate:, :year:, :color:, :price_per_day:, :status:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\AdminController.php(102): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->storeCar()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 07:10:24 --> [Caused by] mysqli_sql_exception: Column 'color' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `color`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'BMW\', \'1243\', \'35432\', \'2001\', NULL, \'10000\', \'available\', \'2025-11-19 07:10:24\', \'2025-11-19 07:10:24\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `color`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'BMW\', \'1243\', \'35432\', \'2001\', NULL, \'10000\', \'available\', \'2025-11-19 07:10:24\', \'2025-11-19 07:10:24\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `color`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (\'BMW\', \'1243\', \'35432\', \'2001\', NULL, \'10000\', \'available\', \'2025-11-19 07:10:24\', \'2025-11-19 07:10:24\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cars` (`brand`, `model`, `license_plate`, `year`, `color`, `price_per_day`, `status`, `created_at`, `updated_at`) VALUES (:brand:, :model:, :license_plate:, :year:, :color:, :price_per_day:, :status:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\AdminController.php(102): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->storeCar()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 08:13:54 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(81): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 08:14:06 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(81): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 08:19:40 --> ErrorException: Cannot redeclare App\Controllers\AdminController::storeCar()
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Controllers\AdminController.php on line 278.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-11-19 08:19:42 --> ErrorException: Cannot redeclare App\Controllers\AdminController::storeCar()
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Controllers\AdminController.php on line 278.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-11-19 08:20:52 --> ParseError: syntax error, unexpected token "public", expecting ";"
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Controllers\AdminController.php on line 419.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Controllers\\AdminController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AdminController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AdminController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AdminController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 08:25:50 --> ParseError: syntax error, unexpected variable "$validation", expecting "function" or "const"
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Controllers\AdminController.php on line 419.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Controllers\\AdminController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AdminController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AdminController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AdminController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 08:26:14 --> ParseError: syntax error, unexpected variable "$validation", expecting "function" or "const"
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Controllers\AdminController.php on line 419.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Controllers\\AdminController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AdminController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AdminController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AdminController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 23:38:23 --> ParseError: syntax error, unexpected variable "$validation", expecting "function" or "const"
+[Method: GET, Route: /]
+in APPPATH\Controllers\AdminController.php on line 419.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Controllers\\AdminController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AdminController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AdminController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AdminController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 23:38:25 --> ParseError: syntax error, unexpected variable "$validation", expecting "function" or "const"
+[Method: GET, Route: /]
+in APPPATH\Controllers\AdminController.php on line 419.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Controllers\\AdminController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AdminController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AdminController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AdminController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 23:38:28 --> ParseError: syntax error, unexpected variable "$validation", expecting "function" or "const"
+[Method: GET, Route: /]
+in APPPATH\Controllers\AdminController.php on line 419.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Controllers\\AdminController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AdminController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AdminController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AdminController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 23:38:38 --> ParseError: syntax error, unexpected variable "$validation", expecting "function" or "const"
+[Method: GET, Route: /]
+in APPPATH\Controllers\AdminController.php on line 419.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Controllers\\AdminController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AdminController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AdminController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AdminController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 23:48:12 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(81): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 23:48:13 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(81): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 23:56:31 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(81): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-19 23:56:38 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(81): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')

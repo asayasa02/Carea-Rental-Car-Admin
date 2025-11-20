@@ -1,0 +1,173 @@
+CRITICAL - 2025-11-20 00:08:01 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(89): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 00:08:07 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(89): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 00:10:15 --> ErrorException: Undefined variable $cars
+[Method: GET, Route: admin/cars/create]
+in APPPATH\Views\admin\cars\create.php on line 22.
+ 1 APPPATH\Views\admin\cars\create.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $cars', 'C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\app\\Views\\admin\\cars\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/create', [], true)
+ 5 APPPATH\Controllers\AdminController.php(89): view('admin/cars/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->createCar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:06:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/cars/history.php"
+[Method: GET, Route: admin/cars/history/6373]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/cars/history.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/history', [], true)
+ 3 APPPATH\Controllers\AdminController.php(477): view('admin/cars/history', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->carHistory('6373')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:06:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/cars/history.php"
+[Method: GET, Route: admin/cars/history/6373]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/cars/history.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/cars/history', [], true)
+ 3 APPPATH\Controllers\AdminController.php(477): view('admin/cars/history', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->carHistory('6373')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:08:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/car_history.php"
+[Method: GET, Route: admin/cars/history/6373]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/car_history.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/car_history', [], true)
+ 3 APPPATH\Controllers\AdminController.php(488): view('admin/car_history', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->carHistory('6373')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:09:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/car_history.php"
+[Method: GET, Route: admin/cars/history/6373]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/car_history.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/car_history', [], true)
+ 3 APPPATH\Controllers\AdminController.php(488): view('admin/car_history', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->carHistory('6373')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:09:16 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/car_history.php"
+[Method: GET, Route: admin/cars/history/65348]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/car_history.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/car_history', [], true)
+ 3 APPPATH\Controllers\AdminController.php(488): view('admin/car_history', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->carHistory('65348')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:09:18 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/car_history.php"
+[Method: GET, Route: admin/cars/history/65349]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/car_history.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/car_history', [], true)
+ 3 APPPATH\Controllers\AdminController.php(488): view('admin/car_history', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->carHistory('65349')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:09:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/car_history.php"
+[Method: GET, Route: admin/cars/history/6373]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/car_history.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/car_history', [], true)
+ 3 APPPATH\Controllers\AdminController.php(488): view('admin/car_history', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->carHistory('6373')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:09:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/car_history.php"
+[Method: GET, Route: admin/cars/history/65348]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/car_history.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/car_history', [], true)
+ 3 APPPATH\Controllers\AdminController.php(488): view('admin/car_history', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->carHistory('65348')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\acer\\Documents\\asya\\ngepress\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-20 02:14:50 --> ErrorException: Cannot redeclare App\Controllers\AdminController::carHistory()
+[Method: GET, Route: admin/cars/history/6373]
+in APPPATH\Controllers\AdminController.php on line 489.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-11-20 02:14:52 --> ErrorException: Cannot redeclare App\Controllers\AdminController::carHistory()
+[Method: GET, Route: admin/tracker]
+in APPPATH\Controllers\AdminController.php on line 489.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-11-20 02:14:54 --> ErrorException: Cannot redeclare App\Controllers\AdminController::carHistory()
+[Method: GET, Route: admin/rentals]
+in APPPATH\Controllers\AdminController.php on line 489.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-11-20 02:14:55 --> ErrorException: Cannot redeclare App\Controllers\AdminController::carHistory()
+[Method: GET, Route: admin/users]
+in APPPATH\Controllers\AdminController.php on line 489.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-11-20 02:14:56 --> ErrorException: Cannot redeclare App\Controllers\AdminController::carHistory()
+[Method: GET, Route: admin/cars]
+in APPPATH\Controllers\AdminController.php on line 489.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-11-20 02:14:56 --> ErrorException: Cannot redeclare App\Controllers\AdminController::carHistory()
+[Method: GET, Route: admin]
+in APPPATH\Controllers\AdminController.php on line 489.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
